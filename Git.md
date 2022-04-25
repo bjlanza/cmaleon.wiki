@@ -39,14 +39,71 @@ Windows:
 ``` console
 $ cd C:/Users/user/my_project
 ```
-Si es necesario podemos crear un directorio con el comando mkdir (**m**a**k**e sub**dir**ectory)
+Si es necesario podemos crear un directorio con el comando _mkdir_ (**m**a**k**e sub**dir**ectory):  
 ``` console
-$ mkdir directorio 
+mkdir directorio 
 ```
-Recordad que podemos consultar donde nos encontramos con el comando
+Recordad que podemos consultar donde nos encontramos dentro del sistema de ficheros con el comando _pwd_:  
 ``` console
-$ pwd
+pwd
 ```
+Para obtener un listado del contenido de un directorio usad el comando _ls_: 
+``` console
+ls -l
+```
+Para obtener una estructura de directorios usad el comando _tree_: 
+``` console
+tree
+```
+
+
 ### Inicializar Repositorio Git
 
+Para inicializar un repositorio Git es tan fácil como usar el comando _init_:  
+``` bash
+git init
+```
+
+
+```diff
++ this text is highlighted in green
+- this text is highlighted in red
+```
 ### Editar Ficheros
+
+El comando **touch** nos permite crear un fichero vacío.
+``` bash
+touch fichero1.txt
+```
+Podemos volcar contenido al fichero por ejemplo la salida del comando _echo_:
+``` bash
+echo "Cabecera Fichero 1" >> fichero1.txt
+```
+> 🔴Recordad: Dos **>>** añade el contenido al fichero, uno solo sobreescribe todo el contenido del fichero.
+
+Podemos mostrar el contenido del fichero con el comando _cat_:
+``` bash
+cat fichero1.txt
+```
+
+Comprobar el estado actual del repositorio:  
+``` bash
+git status
+```
+Añadir ficheros al repositorio o todos a la vez:  
+``` gitconfig
+git add fichero1.txt fichero2.txt
+git add.
+```
+Podemos confirmar los cambios realizando un commit con el comando:  
+``` bash
+git commit -am "Texto explicativo del Commit"
+```
+
+``` bash
+git log
+git log --oneline
+```
+``` bash
+git --version
+```
