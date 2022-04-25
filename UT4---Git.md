@@ -22,8 +22,11 @@ Todos los **commits** se guardan en lo que se denominada como un "Repositorio Gi
 ## Instalación  
 
 ### Windows  
+## Áreas de Trabajo de Git
+<img src="https://www.davidepermunian.com/blog/wp-content/uploads/2018/01/git-flow.png" alt="Áreas de Trabajo" width="800">
 
-## Práctica Inicial  
+
+## Práctica Inicial   
 ### Navegación por directorios y comandos básicos :open_file_folder:  
 Navegar por los directorios hasta la carpeta de nuestro proyecto.  
   
