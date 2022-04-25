@@ -22,7 +22,32 @@ Todos los **commits** se guardan en lo que se denominada como un "Repositorio Gi
 ## Instalación  
 
 ### Windows  
-## Áreas de Trabajo de Git
+
+### Configuración Inicial
+``` console
+git config --global user.name "Tu nombre aquí"
+git config --global user.email "user@email.com"
+```
+Para comprobar la configuración usar:
+``` console
+git config -–global –list
+```
+> Más información en [Configurando Git por primera vez (GIT PRO)](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Configurando-Git-por-primera-vez) 🔗 📘 
+
+## Funcionamiento de Git
+
+### Estados de los ficheros en Git
+**Modificado** - Has modificado archivos.  
+**Preparado** - Has marcado un archivo modificado para que entre en tu próxima instantánea de confirmación.  
+**Confirmado** - Los datos están almacenados de forma segura en tu base de datos local.  
+> Nota: Todas estas operaciones son mantenidas localmente por Git.
+
+Del mismo modo, basándonos en los estados de Git tenemos las secciones correspondientes en Git.  
+1. Work Area (Área de trabajo)  
+1. Staging Area (Área de preparación)  
+1. Local Git Repository (Repositorio Local de Git)   
+1. Remote Repository (Repositorio remoto)  
+
 <img src="https://www.davidepermunian.com/blog/wp-content/uploads/2018/01/git-flow.png" alt="Áreas de Trabajo" width="800">
 
 
@@ -103,10 +128,35 @@ Podemos confirmar los cambios realizando un commit con el comando:
 git commit -am "Texto explicativo del Commit"
 ```
 
-``` bash
+``` js
 git log
 git log --oneline
+// Muestra en una línea los commit realizados pero más elegante
+git log --oneline --decorate --all --graph
 ```
 ``` bash
 git --version
 ```
+
+``` bash
+git help config
+
+```
+
+``` bash
+git reset --soft HEAD~1
+```
+
+``` bash
+git rm fichero1.txt
+```
+
+
+
+
+
+
+## Contenido Extra  
+[Juego Oh My Git!](https://blinry.itch.io/oh-my-git)  
+<img src="https://img.itch.zone/aW1hZ2UvODA4ODEwLzUzMjgzMDMucG5n/original/VHUg%2By.png" alt="Juego Oh My Git" width="600">
+
