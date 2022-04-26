@@ -23,16 +23,33 @@ Todos los **commits** se guardan en lo que se denominada como un "Repositorio Gi
 
 ### Windows  
 
-### Configuración Inicial
+Verificar que la instalación ha sido correcta con:
+``` bash
+git --version
+```
+
+## Configuración Inicial
+Configurar Variables Iniciales de nuestras datos como usuario.  
 ``` console
 git config --global user.name "Tu nombre aquí"
 git config --global user.email "user@email.com"
 ```
-Para comprobar la configuración usar:
+Para comprobar la configuración actual:
 ``` console
 git config -–global –list
 ```
 > Más información en [Configurando Git por primera vez (GIT PRO)](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Configurando-Git-por-primera-vez) 🔗 📘 
+
+## Comandos de Ayuda
+Si tenemos alguna duda los comandos suelen tener su propio manual:
+``` console
+man git
+```
+El comando de ayuda nos da la información precisa de esa opción o parámetro:
+``` console
+git help config
+```
+
 
 ## Funcionamiento de Git
 
@@ -72,7 +89,8 @@ Si es necesario podemos crear un directorio con el comando _mkdir_ (**m**a**k**e
 mkdir directorio 
 ```
 Recordad que podemos consultar donde nos encontramos dentro del sistema de ficheros con el comando _pwd_:  
-``` console
+``` javascript
+// Print Working Directory
 pwd
 ```
 Para obtener un listado del contenido de un directorio usad el comando _ls_: 
@@ -134,9 +152,7 @@ git log --oneline
 // Muestra en una línea los commit realizados pero más elegante
 git log --oneline --decorate --all --graph
 ```
-``` bash
-git --version
-```
+
 
 ``` bash
 git help config
