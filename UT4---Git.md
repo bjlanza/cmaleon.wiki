@@ -121,7 +121,7 @@ git status
 Añadir ficheros al repositorio o todos a la vez:  
 ``` gitconfig
 git add fichero1.txt fichero2.txt
-git add.
+git add .
 ```
 Podemos confirmar los cambios realizando un commit con el comando:  
 ``` bash
