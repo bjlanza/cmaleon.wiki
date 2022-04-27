@@ -3,11 +3,13 @@
 # UT4 Control de versiones - Git y Github  
 
 ## Recursos
-🔗 [GIT PRO (Libro en Castellano)](https://git-scm.com/book/es/v2) :blue_book::es: 
+🔗 [Git PRO (Libro en Castellano)](https://git-scm.com/book/es/v2) :blue_book::es: 
+🔗 [Hoja de Referencia Git de Github](https://training.github.com/downloads/es_ES/github-git-cheat-sheet/) versión web.  
+🔗 [Hoja de Referencia Git de Github](https://training.github.com/downloads/es_ES/github-git-cheat-sheet.pdf) versión pdf.
 
 ## Control de Versiones
 Para ampliar los conocimientos sobre este área esta las lecciones del libro.  
-También en la [Wikipedia](https://es.wikipedia.org/wiki/Control_de_versiones) hay información muy interesante.
+ℹ️ En la [Wikipedia](https://es.wikipedia.org/wiki/Control_de_versiones) existe información complementaria muy interesante.
 
 ## Sobre GIT  
 Git es un sistema de control de versiones distribuido y gratuito (open source). Posibilita a los desarrolladores realizar un seguimiento de los cambios de código, a través de "instantáneas" (**confirmaciones**), del estado actual del proyecto, cuando se realizan.  
@@ -27,11 +29,16 @@ Todos los **commits** se guardan en lo que se denominada como un "Repositorio Gi
 ### Descargar
 [Página de Descargas de Git-SCM (Source Code Management)](https://git-scm.com/downloads)  
 
+Para la instalación seguir los pasos indicados en los materiales de la lección.
+> 👉 Más información en:  
+> [Tutorial Instalación Git - Git PRO](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Instalaci%C3%B3n-de-Git)
+> [Tutorial Instalación Git - Atlassian](https://www.atlassian.com/es/git/tutorials/install-git)
+
+
 ### Windows  
 También podéis descargar Git en:  
 [Git For Windows](https://gitforwindows.org/)  
 > 🟡 No es exactamente la misma versión que la disponible en **Git-SCM**
-
 Verificar que la instalación ha sido correcta con:
 ``` bash
 git --version
@@ -67,8 +74,10 @@ Si tenemos alguna duda los comandos suelen tener su propio manual (en Linux):
 man git
 ```
 El comando de ayuda nos da la información precisa de esa opción o parámetro:
-``` console
-git help config
+``` javascript
+// Ayuda sobre los comandos
+
+git help 
 ```
 
 
@@ -224,6 +233,10 @@ git rm fichero1.txt
 - this text is highlighted in red
 ```
 
+## Herramientas
+### GUI 
+[Tortoise Git](https://tortoisegit.org/)
+### Extensiones IDEs
 
 ## Contenido Extra  
 ### Tutoriales
