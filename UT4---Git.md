@@ -5,6 +5,10 @@
 ## Recursos
 :link: [GIT PRO (Libro en Castellano)](https://git-scm.com/book/es/v2) :blue_book::es: 
 
+## Control de Versiones
+Para ampliar los conocimientos sobre este área esta las lecciones del libro.  
+También en la [Wikipedia](https://es.wikipedia.org/wiki/Control_de_versiones) hay información muy interesante.
+
 ## Sobre GIT  
 Git es un sistema de control de versiones distribuido y gratuito (open source). Posibilita a los desarrolladores realizar un seguimiento de los cambios de código, a través de "instantáneas" (**confirmaciones**), del estado actual del proyecto, cuando se realizan.  
 La utilización de confirmaciones (**commits**) permite a los desarrolladores probar, depurar y crear nuevas características de forma colaborativa.  
@@ -20,8 +24,12 @@ Todos los **commits** se guardan en lo que se denominada como un "Repositorio Gi
 * Diseño sencillo
 
 ## Instalación  
+### Descargar
+[Página de Descargas de Git-SCM (Source Code Management](https://git-scm.com/downloads)  
 
 ### Windows  
+También podéis descargar Git en:  
+[Git For Windows](https://gitforwindows.org/)  
 
 Verificar que la instalación ha sido correcta con:
 ``` bash
@@ -38,10 +46,22 @@ Para comprobar la configuración actual:
 ``` console
 git config -–global –list
 ```
-> Más información en [Configurando Git por primera vez (GIT PRO)](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Configurando-Git-por-primera-vez) 🔗 📘 
+### Contenido extra (Centraros en lo principal)
+#### Alias
+Los alias se utilizan para crear atajos de comandos, se puede guardar diferentes alias de forma global y quedarán guardados en la configuración de git.
+``` javascript
+// Guardamos el alias "lg" que ejecutará todo lo que está entre comillas
+git config --global alias.lg "log --oneline --decorate --all --graph"
+// Para visualizar el archivo config con los alias creados
+git config --global -e
+```
+
+> Más información en:  
+[Configurando Git por primera vez (GIT PRO)](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Configurando-Git-por-primera-vez) 🔗 📘   
+[Learntutorials - Configuración](https://learntutorials.net/es/git/topic/397/configuracion)🔗
 
 ## Comandos de Ayuda
-Si tenemos alguna duda los comandos suelen tener su propio manual:
+Si tenemos alguna duda los comandos suelen tener su propio manual (en Linux):
 ``` console
 man git
 ```
@@ -109,12 +129,13 @@ Para inicializar un repositorio Git es tan fácil como usar el comando _init_:
 ``` bash
 git init
 ```
+Al inicializar el repositorio Git, se crea una carpeta oculta, cuyo contenido no debemos manipular directamente.
+Para visualizar en Linux el contenido podemos utilizar el contenido con:
 
-
-```diff
-+ this text is highlighted in green
-- this text is highlighted in red
+``` bash
+tree -L 3 .git
 ```
+
 ### Editar Ficheros
 
 El comando **touch** nos permite crear un fichero vacío.
@@ -145,7 +166,7 @@ Podemos confirmar los cambios realizando un commit con el comando:
 ``` bash
 git commit -am "Texto explicativo del Commit"
 ```
-
+### Visualizar los logs  
 ``` js
 git log
 git log --oneline
@@ -158,21 +179,37 @@ git log --oneline --decorate --all --graph
 git help config
 
 ```
+## Revisar o deshacer commits ejecutados  
 
+Tras confirmar los cambios mediante el comando commit, se puede editar el contenido o eliminarlo por completo en cualquier momento posterior. Por ejemplo, un caso muy típico es precipitarse al realizar el commit y olvidarse de algún archivo o configuración importante.  
+En este caso, es posible registrar archivos nuevos o modificados a posteriori mediante el comando git add y volver a confirmarlos. Para ello, se añade --amend al comando estándar:  
+``` bash
+git commit --amend
+```
+Para **deshacer** el último **commit** confirmado, se utiliza el comando:  
 ``` bash
 git reset --soft HEAD~1
 ```
+
 
 ``` bash
 git rm fichero1.txt
 ```
 
+## Diff
 
-
-
+```diff
++ this text is highlighted in green
+- this text is highlighted in red
+```
 
 
 ## Contenido Extra  
+### Tutoriales
+[https://carlogilmar.gitbooks.io/git-course/content/](Curso de Git por Carlo Gilmar)  
+[Tutorial Git de BluuWeb](https://bluuweb.github.io/tutorial-github/01-fundamentos/)  
+[Tutorial de Git en Ionos](https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/tutorial-de-git/)  
+### Gamificación
 [Juego Oh My Git!](https://blinry.itch.io/oh-my-git)  
 <img src="https://img.itch.zone/aW1hZ2UvODA4ODEwLzUzMjgzMDMucG5n/original/VHUg%2By.png" alt="Juego Oh My Git" width="600">
 
