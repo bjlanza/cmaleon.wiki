@@ -57,11 +57,10 @@ git config -–global –list
 
  <details>
   
-  <summary> Contenido extra ➕ </summary>
+  <summary> Contenido extra (Alias) ➕ </summary>
   
   ### Alias
-  
-  
+    
 Los alias se utilizan para crear atajos de comandos, se puede guardar diferentes alias de forma global y quedarán guardados en la configuración de git.
 ``` javascript
 // Guardamos el alias "lg" que ejecutará todo lo que está entre comillas
@@ -69,12 +68,11 @@ git config --global alias.lg "log --oneline --decorate --all --graph"
 // Para visualizar el archivo config con los alias creados
 git config --global -e
 ```
-
-  </details>
+</details>
 
 > Más información en:  
-🔗[Configurando Git por primera vez (Git PRO)](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Configurando-Git-por-primera-vez)  📘   
-[Learntutorials - Configuración](https://learntutorials.net/es/git/topic/397/configuracion)🔗
+🔗 [Configurando Git por primera vez (Git PRO)](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Configurando-Git-por-primera-vez)  📘   
+🔗 [Learntutorials - Configuración](https://learntutorials.net/es/git/topic/397/configuracion)
 
 ## Comandos de Ayuda
 Si tenemos alguna duda los comandos suelen tener su propio manual (en Linux):
@@ -242,7 +240,7 @@ git rm fichero1.txt
 
 ## Herramientas
 ### GUI 
-[Tortoise Git](https://tortoisegit.org/)
+🔗 [Tortoise Git](https://tortoisegit.org/)
 ### Extensiones IDEs
 
 ## Contenido Extra  
