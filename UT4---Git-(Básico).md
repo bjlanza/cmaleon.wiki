@@ -3,9 +3,9 @@
 # UT4 Control de versiones - Git y Github  
 
 ## Recursos
-🔗 [Git PRO (Libro en Castellano)](https://git-scm.com/book/es/v2) :blue_book::es: 
-🔗 [Hoja de Referencia Git de Github](https://training.github.com/downloads/es_ES/github-git-cheat-sheet/) versión web.  
-🔗 [Hoja de Referencia Git de Github](https://training.github.com/downloads/es_ES/github-git-cheat-sheet.pdf) versión pdf.
+🔗 [Git PRO (Libro en Castellano)](https://git-scm.com/book/es/v2) :blue_book::es:  
+🔗 [Hoja de Referencia Git de Github](https://training.github.com/downloads/es_ES/github-git-cheat-sheet/) (versión web)  
+🔗 [Hoja de Referencia Git de Github](https://training.github.com/downloads/es_ES/github-git-cheat-sheet.pdf) (versión pdf)  
 
 ## Control de Versiones
 Para ampliar los conocimientos sobre este área esta las lecciones del libro.  
@@ -30,8 +30,8 @@ Todos los **commits** se guardan en lo que se denominada como un "Repositorio Gi
 [Página de Descargas de Git-SCM (Source Code Management)](https://git-scm.com/downloads)  
 
 Para la instalación seguir los pasos indicados en los materiales de la lección.
-> 👉 Más información en:  
-> [Tutorial Instalación Git - Git PRO](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Instalaci%C3%B3n-de-Git)
+> ℹ️  Más información en:  
+> [Tutorial Instalación Git - Git PRO](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Instalaci%C3%B3n-de-Git)  
 > [Tutorial Instalación Git - Atlassian](https://www.atlassian.com/es/git/tutorials/install-git)
 
 
@@ -54,8 +54,14 @@ Para comprobar la configuración actual:
 ``` console
 git config -–global –list
 ```
-### Contenido extra (Centraros en lo principal)
-#### Alias
+
+ <details>
+  
+  <summary> Contenido extra ➕ </summary>
+  
+  ### Alias
+  
+  
 Los alias se utilizan para crear atajos de comandos, se puede guardar diferentes alias de forma global y quedarán guardados en la configuración de git.
 ``` javascript
 // Guardamos el alias "lg" que ejecutará todo lo que está entre comillas
@@ -63,6 +69,8 @@ git config --global alias.lg "log --oneline --decorate --all --graph"
 // Para visualizar el archivo config con los alias creados
 git config --global -e
 ```
+
+  </details>
 
 > Más información en:  
 🔗[Configurando Git por primera vez (Git PRO)](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Configurando-Git-por-primera-vez)  📘   
@@ -79,7 +87,6 @@ El comando de ayuda nos da la información precisa de esa opción o parámetro:
 
 git help 
 ```
-
 
 ## Funcionamiento de Git
 
