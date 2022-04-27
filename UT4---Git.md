@@ -166,15 +166,26 @@ Podemos confirmar los cambios realizando un commit con el comando:
 ``` bash
 git commit -am "Texto explicativo del Commit"
 ```
-### Visualizar los logs  
+### Mostrar el historial de commits
+Para visualizar los últimos cambios que se han realizado en el repositorio se utiliza el comando:  
+``` bash
+git log [<options>] [<revision-range>] [[--] <path>…​]
+```
+Por defecto, el comando git log lista los commits confirmados en orden cronológico inverso: la suma de comprobación SHA-1, el autor (nombre y dirección de correo electrónico) y la fecha en la que se realizó cada commit. Adicionalmente, se muestra un comentario individual que ayuda para poder buscar rápidamente entre las diferentes versiones.  
+
+|**Parámetros   para git log**|**Descripción**   	|
+|---	|---	|
+| -p  	| Muestra también los cambios incluidos en un commit |
+| -2  	| Enumera solo los dos últimos commits ejecutados  |
+| --stat  | Añade una pequeña estadística a cada registro que muestra qué archivos se han modificado y cuántas líneas se han insertado o eliminado  	|
+| --pretty  |  Cambia el formato de salida con diferentes posibilidades; por ejemplo, --pretty=online enumera todos los commits en una sola línea 	|
+| --abbrev-commit |  Muestra solo los primeros caracteres de una suma de comprobación SHA-1	|
+| --relative-date  | Muestra la fecha de un cambio en formato relativo (por ejemplo, “hace dos semanas”)  	|
 ``` js
-git log
 git log --oneline
 // Muestra en una línea los commit realizados pero más elegante
 git log --oneline --decorate --all --graph
 ```
-
-
 ``` bash
 git help config
 
@@ -190,7 +201,12 @@ Para **deshacer** el último **commit** confirmado, se utiliza el comando:
 ``` bash
 git reset --soft HEAD~1
 ```
-
+Este comando cancela el commit confirmado por última vez en el HEAD.   
+Los archivos que contiene se restablecen como cambios planificados para el siguiente commit.
+Para eliminar por completo los datos confirmados se ejecuta el siguiente comando en lugar del anterior:  
+``` bash
+git reset --hard HEAD~1
+```
 
 ``` bash
 git rm fichero1.txt
@@ -206,9 +222,10 @@ git rm fichero1.txt
 
 ## Contenido Extra  
 ### Tutoriales
-[https://carlogilmar.gitbooks.io/git-course/content/](Curso de Git por Carlo Gilmar)  
-[Tutorial Git de BluuWeb](https://bluuweb.github.io/tutorial-github/01-fundamentos/)  
+[Tutorial de Git por Carlo Gilmar](https://carlogilmar.gitbooks.io/git-course/content/)  
+[Tutorial de Git de BluuWeb](https://bluuweb.github.io/tutorial-github/01-fundamentos/)  
 [Tutorial de Git en Ionos](https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/tutorial-de-git/)  
+[Tutorial de Git por Atlassian](https://www.atlassian.com/es/git/tutorials/what-is-git)  
 ### Gamificación
 [Juego Oh My Git!](https://blinry.itch.io/oh-my-git)  
 <img src="https://img.itch.zone/aW1hZ2UvODA4ODEwLzUzMjgzMDMucG5n/original/VHUg%2By.png" alt="Juego Oh My Git" width="600">
