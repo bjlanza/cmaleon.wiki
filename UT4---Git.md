@@ -3,7 +3,7 @@
 # UT4 Control de versiones - Git y Github  
 
 ## Recursos
-:link: [GIT PRO (Libro en Castellano)](https://git-scm.com/book/es/v2) :blue_book::es: 
+🔗 [GIT PRO (Libro en Castellano)](https://git-scm.com/book/es/v2) :blue_book::es: 
 
 ## Control de Versiones
 Para ampliar los conocimientos sobre este área esta las lecciones del libro.  
@@ -12,8 +12,8 @@ También en la [Wikipedia](https://es.wikipedia.org/wiki/Control_de_versiones) h
 ## Sobre GIT  
 Git es un sistema de control de versiones distribuido y gratuito (open source). Posibilita a los desarrolladores realizar un seguimiento de los cambios de código, a través de "instantáneas" (**confirmaciones**), del estado actual del proyecto, cuando se realizan.  
 La utilización de confirmaciones (**commits**) permite a los desarrolladores probar, depurar y crear nuevas características de forma colaborativa.  
-Todos los **commits** se guardan en lo que se denominada como un "Repositorio Git". El repositoriose puede alojar de forma local en un ordenador, en servidores privados o en sitios web de código abierto, como es el caso de Github.  
-> GIT Fue creado por Linus Torvald como herramienta para facilitar el desarrollo del Kernel Linux en 2005.  
+Todos los **commits** se guardan en lo que se denominada como un "Repositorio Git". El repositorio se puede alojar de forma local en un ordenador, en servidores privados o en sitios web de código abierto, como es el caso de Github.  
+> ℹ️ GIT Fue creado por _Linus Torvald_ como herramienta para facilitar el desarrollo del kernel Linux en 2005.  
 
 ### Características:
 * Es un sistema de archivos
@@ -25,11 +25,12 @@ Todos los **commits** se guardan en lo que se denominada como un "Repositorio Gi
 
 ## Instalación  
 ### Descargar
-[Página de Descargas de Git-SCM (Source Code Management](https://git-scm.com/downloads)  
+[Página de Descargas de Git-SCM (Source Code Management)](https://git-scm.com/downloads)  
 
 ### Windows  
 También podéis descargar Git en:  
 [Git For Windows](https://gitforwindows.org/)  
+> 🟡 No es exactamente la misma versión que la disponible en **Git-SCM**
 
 Verificar que la instalación ha sido correcta con:
 ``` bash
@@ -57,7 +58,7 @@ git config --global -e
 ```
 
 > Más información en:  
-[Configurando Git por primera vez (GIT PRO)](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Configurando-Git-por-primera-vez) 🔗 📘   
+🔗[Configurando Git por primera vez (Git PRO)](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Configurando-Git-por-primera-vez)  📘   
 [Learntutorials - Configuración](https://learntutorials.net/es/git/topic/397/configuracion)🔗
 
 ## Comandos de Ayuda
@@ -74,10 +75,10 @@ git help config
 ## Funcionamiento de Git
 
 ### Estados de los ficheros en Git
-**Modificado** - Has modificado archivos.  
-**Preparado** - Has marcado un archivo modificado para que entre en tu próxima instantánea de confirmación.  
-**Confirmado** - Los datos están almacenados de forma segura en tu base de datos local.  
-> Nota: Todas estas operaciones son mantenidas localmente por Git.
+**Modified (Modificado)** - Has modificado archivos.  
+**Staged (Preparado)** - Has marcado un archivo modificado para que entre en tu próxima instantánea de confirmación.  
+**Committed (Confirmado)** - Los datos están almacenados de forma segura en tu base de datos local.  
+> ℹ️ Nota: Todas estas operaciones son mantenidas localmente por Git.
 
 Del mismo modo, basándonos en los estados de Git tenemos las secciones correspondientes en Git.  
 1. Work Area (Área de trabajo)  
@@ -130,7 +131,7 @@ Para inicializar un repositorio Git es tan fácil como usar el comando _init_:
 git init
 ```
 Al inicializar el repositorio Git, se crea una carpeta oculta, cuyo contenido no debemos manipular directamente.
-Para visualizar en Linux el contenido podemos utilizar el contenido con:
+Para visualizar en Linux su contenido podemos utilizar el comando:
 
 ``` bash
 tree -L 3 .git
@@ -146,7 +147,7 @@ Podemos volcar contenido al fichero por ejemplo la salida del comando _echo_:
 ``` bash
 echo "Cabecera Fichero 1" >> fichero1.txt
 ```
-> 🔴Recordad: Dos **>>** añade el contenido al fichero, uno solo sobreescribe todo el contenido del fichero.
+> 🔴Recordad: **Dos** **>>** añade el contenido al fichero; **Uno** sobreescribe todo el contenido del fichero.
 
 Podemos mostrar el contenido del fichero con el comando _cat_:
 ``` bash
@@ -154,9 +155,13 @@ cat fichero1.txt
 ```
 
 Comprobar el estado actual del repositorio:  
-``` bash
+``` javascript
 git status
+// Podemos obtener la misma información de forma abreviada con:
+git status -s
+git status --short
 ```
+
 Añadir ficheros al repositorio o todos a la vez:  
 ``` gitconfig
 git add fichero1.txt fichero2.txt
@@ -164,7 +169,7 @@ git add .
 ```
 Podemos confirmar los cambios realizando un commit con el comando:  
 ``` bash
-git commit -am "Texto explicativo del Commit"
+git commit -am "Texto explicativo del commit"
 ```
 ### Mostrar el historial de commits
 Para visualizar los últimos cambios que se han realizado en el repositorio se utiliza el comando:  
@@ -222,11 +227,11 @@ git rm fichero1.txt
 
 ## Contenido Extra  
 ### Tutoriales
-[Tutorial de Git por Carlo Gilmar](https://carlogilmar.gitbooks.io/git-course/content/)  
-[Tutorial de Git de BluuWeb](https://bluuweb.github.io/tutorial-github/01-fundamentos/)  
-[Tutorial de Git en Ionos](https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/tutorial-de-git/)  
-[Tutorial de Git por Atlassian](https://www.atlassian.com/es/git/tutorials/what-is-git)  
+🔗 [Tutorial de Git por Carlo Gilmar](https://carlogilmar.gitbooks.io/git-course/content/)  
+🔗 [Tutorial de Git de BluuWeb](https://bluuweb.github.io/tutorial-github/01-fundamentos/)  
+🔗 [Tutorial de Git en Ionos](https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/tutorial-de-git/)  
+🔗 [Tutorial de Git por Atlassian](https://www.atlassian.com/es/git/tutorials/what-is-git)  
 ### Gamificación
-[Juego Oh My Git!](https://blinry.itch.io/oh-my-git)  
+🔗 [Juego Oh My Git!](https://blinry.itch.io/oh-my-git)  
 <img src="https://img.itch.zone/aW1hZ2UvODA4ODEwLzUzMjgzMDMucG5n/original/VHUg%2By.png" alt="Juego Oh My Git" width="600">
 
