@@ -72,7 +72,7 @@ git config --global -e
 
 > Más información en:  
 🔗 [Configurando Git por primera vez (Git PRO)](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Configurando-Git-por-primera-vez)  📘   
-🔗 [Learntutorials - Configuración](https://learntutorials.net/es/git/topic/397/configuracion)
+🔗 [Configuración de Git - Learntutorials](https://learntutorials.net/es/git/topic/397/configuracion)
 
 ## Comandos de Ayuda
 Si tenemos alguna duda los comandos suelen tener su propio manual (en Linux):
@@ -104,6 +104,10 @@ Del mismo modo, basándonos en los estados de Git tenemos las secciones correspo
 
 
 ## Práctica Inicial   
+
+ <details>  
+  <summary> Contenido extra (Navegación Sistema de Ficheros) ➕ </summary>  
+
 ### Navegación por directorios y comandos básicos :open_file_folder:  
 Navegar por los directorios hasta la carpeta de nuestro proyecto.  
   
@@ -128,20 +132,22 @@ Recordad que podemos consultar donde nos encontramos dentro del sistema de fiche
 // Print Working Directory
 pwd
 ```
-Para obtener un listado del contenido de un directorio usad el comando _ls_: 
+Para obtener un listado del contenido de un directorio se usa el comando _ls_: 
 ``` console
 ls -l
 ```
-Para obtener una estructura de directorios usad el comando _tree_: 
+Para obtener una estructura de directorios se usa el comando _tree_: 
 ``` console
 tree
 ```
-
+</details>  
 
 ### Inicializar Repositorio Git
 
 Para inicializar un repositorio Git es tan fácil como usar el comando _init_:  
-``` bash
+``` javascript
+// Inicia un nuevo repositorio
+// Crea la carpeta oculta .git
 git init
 ```
 Al inicializar el repositorio Git, se crea una carpeta oculta, cuyo contenido no debemos manipular directamente.
@@ -151,6 +157,12 @@ Para visualizar en Linux su contenido podemos utilizar el comando:
 tree -L 3 .git
 ```
 
+ <details>  
+  <summary> Contenido extra (Git Init) ➕ </summary>  
+
+  🔗 [Información sobre Git Init - Atlassian](https://www.atlassian.com/es/git/tutorials/setting-up-a-repository/git-init)  
+ </details>
+  
 ### Editar Ficheros
 
 El comando **touch** nos permite crear un fichero vacío.
