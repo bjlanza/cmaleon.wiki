@@ -211,6 +211,8 @@ git commit -am "Texto explicativo del commit"
 <details>  
   <summary> Contenido extra (Mensajes Commit) ➕ </summary>  
 
+<img src="https://user-images.githubusercontent.com/4384524/165853604-04eb3221-4000-4814-b8d4-e80d835eae07.png" alt="Mensajes Commit" width="500">  
+
 #### Las siete reglas de un gran mensaje de confirmación de Git  
 
 1. Separe el asunto del cuerpo con una línea en blanco  
