@@ -68,6 +68,8 @@ git config --global alias.lg "log --oneline --decorate --all --graph"
 // Para visualizar el archivo config con los alias creados
 git config --global -e
 ```
+> Más información de los Alias en Git en:  
+[Tutorial de Git Alias - Atlassian](https://www.atlassian.com/es/git/tutorials/git-alias)  
 </details>
 
 > Más información en:  
@@ -197,6 +199,8 @@ Podemos confirmar los cambios realizando un commit con el comando:
 ``` bash
 git commit -am "Texto explicativo del commit"
 ```
+> ℹ️ Más información de Git Commit en: 
+🔗 [Tutorial Git Commit - Atlassian](https://www.atlassian.com/es/git/tutorials/saving-changes/git-commit)
 ### Mostrar el historial de commits
 Para visualizar los últimos cambios que se han realizado en el repositorio se utiliza el comando:  
 ``` bash
