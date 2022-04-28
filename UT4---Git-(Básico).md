@@ -207,6 +207,25 @@ git commit -am "Texto explicativo del commit"
 ```
 > ℹ️ Más información de Git Commit en: 
 🔗 [Tutorial Git Commit - Atlassian](https://www.atlassian.com/es/git/tutorials/saving-changes/git-commit)
+ 
+<details>  
+  <summary> Contenido extra (Mensajes Commit) ➕ </summary>  
+
+#### Las siete reglas de un gran mensaje de confirmación de Git  
+
+1. Separe el asunto del cuerpo con una línea en blanco  
+1. Limite la línea del asunto a 50 caracteres  
+1. Escriba el asunto en mayúsculas  
+1. No termine la línea del asunto con un punto  
+1. Utilice el modo imperativo en el asunto  
+1. Envuelva el cuerpo a 72 caracteres  
+1. Utilice el cuerpo para explicar el **qué** y el **por qué** en lugar del **cómo**  
+
+
+🔗 [Buenas Prácticas para los mensajes de commit](https://cbea.ms/git-commit/) 🏴󠁧󠁢󠁥󠁮󠁧󠁿   
+ </details>
+
+
 ### Mostrar el historial de commits
 Para visualizar los últimos cambios que se han realizado en el repositorio se utiliza el comando:  
 ``` bash
