@@ -53,7 +53,13 @@ git config --global user.email "user@email.com"
 Para comprobar la configuración actual:
 ``` console
 git config -–global –list
-```
+```  
+### 🚩Salir del modo edición "Vim"🚩  
+ **Vim** es el editor de código en la línea de comandos (CLI)
+
+Para salir del modo edición de la líneas de comando presionar **:q**, 
+en caso de realizar algún cambio sin guardar escribir **:qa**  
+**:q!** también sirve para salir sin guardar  
 
  <details>
   
