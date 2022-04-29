@@ -298,4 +298,5 @@ git rm fichero1.txt
 ### Gamificación
 🔗 [Juego Oh My Git!](https://blinry.itch.io/oh-my-git)  
 <img src="https://img.itch.zone/aW1hZ2UvODA4ODEwLzUzMjgzMDMucG5n/original/VHUg%2By.png" alt="Juego Oh My Git" width="600">
-
+🔗 [Visualizing Git (D3)](http://git-school.github.io/visualizing-git/)
+<img src="https://github.com/git-school/visualizing-git/blob/gh-pages/images/viz-rebase.gif" alt="Visualizing Git" width="600">
