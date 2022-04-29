@@ -90,17 +90,23 @@ man git
 El comando de ayuda nos da la información precisa de esa opción o parámetro:
 ``` javascript
 // Ayuda sobre los comandos
-
 git help 
 ```
 
 ## Funcionamiento de Git
 
+Git se compone de cuatro tipos de objetos principales:
+
+* **Blobs** almacenan el contenido de los archivos  
+* **Tres** almacenan el contenido de los directorios  
+* **Commits** almacenan un puntero a un árbol junto con metadatos sobre el commit  
+* **Refs** apuntan, o se refieren, a otros objetos en el gráfico usando un nombre amigable  
+
 ### Estados de los ficheros en Git
-**Modified (Modificado)** - Has modificado archivos.  
-**Staged (Preparado)** - Has marcado un archivo modificado para que entre en tu próxima instantánea de confirmación.  
-**Committed (Confirmado)** - Los datos están almacenados de forma segura en tu base de datos local.  
-> ℹ️ Nota: Todas estas operaciones son mantenidas localmente por Git.
+**Modified (Modificado)** - Has modificado archivos  
+**Staged (Preparado)** - Has marcado un archivo modificado para que entre en tu próxima instantánea de confirmación  
+**Committed (Confirmado)** - Los datos están almacenados de forma segura en tu base de datos local  
+> ℹ️ Nota: Todas estas operaciones son mantenidas localmente por Git
 
 Del mismo modo, basándonos en los estados de Git tenemos las secciones correspondientes en Git.  
 1. Work Area (Área de trabajo)  
@@ -110,6 +116,45 @@ Del mismo modo, basándonos en los estados de Git tenemos las secciones correspo
 
 <img src="https://www.davidepermunian.com/blog/wp-content/uploads/2018/01/git-flow.png" alt="Áreas de Trabajo" width="800">
 
+
+### Comandos Básicos (Porcelana)  
+
+* `git add` coloca los archivos de tu directorio de trabajo en el índice.  
+* `git commit` confirma el estado actual del índice en el repositorio.  
+* `git checkout <rev>` mueve `HEAD` a `<rev>`.  
+* `git checkout -b <branch> <rev>` crea una nueva rama llamada `<branch>` en `<rev>` (o en `HEAD` si no se especifica) y cambia a esa rama.  
+* `git reset --hard <rev>` mueve `HEAD` a `<rev>` y reinicia el índice y su directorio de trabajo para que coincida con el contenido del repositorio en `<rev>`.  
+* `git reflog <ref>` muestra el reflog de `<ref>` (o de `HEAD` si no se especifica ninguno).  
+* `git merge <rev>` fusiona `<rev>` en su rama actual.  
+   * Añadir `--no-ff` evitas que Git realice fusiones rápidas.  
+   * Añadir "X" te permite especificar una opción para la estrategia de fusión actual, por ejemplo, "X ignore-space-change".  
+   * Añadir `-s` permite especificar una estrategia de fusión completamente diferente, por ejemplo, `-s ours`.  
+* `git rebase <rev>` repite los commits de `HEAD` a la base de fusión de `HEAD` y `<rev>` encima de `<rev>`, y mueve tu rama actual al commit más reciente creado.  
+   * Añadir la bandera `-i` le permite modificar el historial de confirmaciones entre `HEAD` y `<rev>`.  
+* `git tag <tag> <rev>` crea una etiqueta no anotada llamada `<tag>` en `<rev>` (o en `HEAD` si no se especifica ninguna).  
+   * Añadiendo la bandera "a" se crea una etiqueta con anotaciones.  
+* `git cherry-pick <rev>` crea un nuevo commit en `HEAD` que contiene los cambios en `<rev>`.  
+  * Si `<rev>` es una confirmación de fusión, debe especificar la opción `-m <n>`, donde `<n>` es el padre a tratar como la línea principal para la fusión.  
+* `git bisect` le permite encontrar la confirmación que introdujo un cambio a través de un algoritmo de búsqueda binaria.  
+> ℹ️ Plumbing vs Porcelain  
+🔗 [Fontanería VS Porcelana](https://git-scm.com/book/es/v2/Los-entresijos-internos-de-Git-Fontaner%C3%ADa-y-porcelana) 
+ <details>  
+  <summary> Contenido extra (Plumbing vs Porcelain) ➕ </summary>  
+ 
+El término "Porcelana" se aplica a los comandos de alto nivel, con salida:  
+* Destinada a ser leída por un humano
+* No está pensada para ser analizada (parseada)
+* Susceptible de cambios/evoluciones  
+
+Si programamos un script, se debe utilizar, si es posible, comandos de fontanería, con salidas estables. No comandos de porcelana.  
+Sin embargo, puede utilizar la salida de un comando de porcelana que tenga la opción --porcelain en el script (ver más abajo), como:  
+
+``` bash
+git status --porcelain
+git push --porcelain
+git blame --porcelain
+```
+</details> 
 
 ## Práctica Inicial   
 
@@ -140,11 +185,11 @@ Recordad que podemos consultar donde nos encontramos dentro del sistema de fiche
 // Print Working Directory
 pwd
 ```
-Para obtener un listado del contenido de un directorio se usa el comando _ls_: 
+Para obtener un listado del contenido de un directorio se utiliza el comando _ls_: 
 ``` console
 ls -l
 ```
-Para obtener una estructura de directorios se usa el comando _tree_: 
+Para obtener una estructura de directorios se utiliza el comando _tree_: 
 ``` console
 tree
 ```
@@ -297,6 +342,6 @@ git rm fichero1.txt
 🔗 [Coursera - Versión Control with Git - Atlassian](https://www.coursera.org/learn/version-control-with-git)  
 ### Gamificación
 🔗 [Juego Oh My Git!](https://blinry.itch.io/oh-my-git)  
-<img src="https://img.itch.zone/aW1hZ2UvODA4ODEwLzUzMjgzMDMucG5n/original/VHUg%2By.png" alt="Juego Oh My Git" width="600">
-🔗 [Visualizing Git (D3)](http://git-school.github.io/visualizing-git/)
+<img src="https://img.itch.zone/aW1hZ2UvODA4ODEwLzUzMjgzMDMucG5n/original/VHUg%2By.png" alt="Juego Oh My Git" width="600">  
+🔗 [Visualizing Git (D3)](http://git-school.github.io/visualizing-git/)  
 <img src="https://github.com/git-school/visualizing-git/blob/gh-pages/images/viz-rebase.gif" alt="Visualizing Git" width="600">
