@@ -314,6 +314,7 @@ Para eliminar por completo los datos confirmados se ejecuta el siguiente comando
 ``` bash
 git reset --hard HEAD~1
 ```
+<img src="https://user-images.githubusercontent.com/4384524/165925166-ed54b05a-ac9e-4e99-ac38-f8019d0b161d.png" alt="3 Opciones de Git Reset by PluralSight (Aaron Stewart)" width="600"> 
 
 ``` bash
 git rm fichero1.txt
@@ -325,23 +326,3 @@ git rm fichero1.txt
 + this text is highlighted in green
 - this text is highlighted in red
 ```
-
-## Herramientas
-### GUI 
-🔗 [Tortoise Git](https://tortoisegit.org/)
-### Extensiones IDEs
-
-## Contenido Extra  
-### Tutoriales
-🔗 [Tutorial de Git por Carlo Gilmar](https://carlogilmar.gitbooks.io/git-course/content/)  
-🔗 [Tutorial de Git de BluuWeb](https://bluuweb.github.io/tutorial-github/01-fundamentos/)  
-🔗 [Tutorial de Git en Ionos](https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/tutorial-de-git/)  
-🔗 [Tutorial de Git por Atlassian](https://www.atlassian.com/es/git/tutorials/what-is-git)  
-### Cursos  
-🔗 [Coursera - Introduction to Git and GitHub - Google](https://www.coursera.org/learn/introduction-git-github)    
-🔗 [Coursera - Versión Control with Git - Atlassian](https://www.coursera.org/learn/version-control-with-git)  
-### Gamificación
-🔗 [Juego Oh My Git!](https://blinry.itch.io/oh-my-git)  
-<img src="https://img.itch.zone/aW1hZ2UvODA4ODEwLzUzMjgzMDMucG5n/original/VHUg%2By.png" alt="Juego Oh My Git" width="600">  
-🔗 [Visualizing Git (D3)](http://git-school.github.io/visualizing-git/)  
-<img src="https://github.com/git-school/visualizing-git/blob/gh-pages/images/viz-rebase.gif" alt="Visualizing Git" width="600">
