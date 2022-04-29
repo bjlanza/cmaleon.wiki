@@ -87,6 +87,7 @@ Si tenemos alguna duda los comandos suelen tener su propio manual (en Linux):
 ``` console
 man git
 ```
+> ℹ️ 🔗 Podemos consultar el [manual en línea](https://manpages.debian.org/stretch/git-man/git.1.en.html) (inglés)  
 El comando de ayuda nos da la información precisa de esa opción o parámetro:
 ``` javascript
 // Ayuda sobre los comandos
