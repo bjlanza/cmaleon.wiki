@@ -56,14 +56,16 @@ git config -–global –list
 ```  
 ### 🚩Salir del modo edición "Vim"🚩  
  **Vim** es el editor de código en la línea de comandos (CLI)
-
-Para salir del modo edición de la líneas de comando presionar **:q**, 
-en caso de realizar algún cambio sin guardar escribir **:qa**  
-**:q!** también sirve para salir sin guardar  
+**i** para comenzar a editar  
+**esc**para salir del modo edición  
+**:q** es salir, pero avisa de que no se han guardado los cambios  
+**:qa** es abandonar, todos los buffers, sin guardar, pero te avisa de que no has guardado  
+**:qa!** es salir de todos los buffers, sin guardar, y sin advertencia  
+**:wq** para guardar y salir  
 
  <details>
   
-  <summary> Contenido extra (Alias) ➕ </summary>
+  <summary>➕ Contenido extra (Alias)</summary>
   
   ### Alias
     
@@ -160,7 +162,7 @@ git blame --porcelain
 ## Práctica Inicial   
 
  <details>  
-  <summary> Contenido extra (Navegación Sistema de Ficheros) ➕ </summary>  
+  <summary>➕ Contenido extra (Navegación Sistema de Ficheros)</summary>  
 
 ### Navegación por directorios y comandos básicos :open_file_folder:  
 Navegar por los directorios hasta la carpeta de nuestro proyecto.  
@@ -212,7 +214,7 @@ tree -L 3 .git
 ```
 
  <details>  
-  <summary> Contenido extra (Git Init) ➕ </summary>  
+  <summary>➕ Contenido extra (Git Init)</summary>  
 
   🔗 [Información sobre Git Init - Atlassian](https://www.atlassian.com/es/git/tutorials/setting-up-a-repository/git-init)  
  </details>
@@ -240,13 +242,25 @@ git status
 // Podemos obtener la misma información de forma abreviada con:
 git status -s
 git status --short
+# Además se muestra la rama actual
+git status -sb
 ```
-
+Para añadir ficheros al Stage se utiliza el comando `git add`:  
+``` javascript
+git add [file]
+# Se agregan todos los archivos en el stage
+git add *
+# Se agregan los archivos con la extensión especificada
+git add *.[extension]
+# Se agregan todos los archivos dentro de la carpeta especificada
+git add /[folder]
+```  
 Añadir ficheros al repositorio o todos a la vez:  
-``` gitconfig
+``` javascript
 git add fichero1.txt fichero2.txt
 git add .
 ```
+
 Podemos confirmar los cambios realizando un commit con el comando:  
 ``` bash
 git commit -am "Texto explicativo del commit"
