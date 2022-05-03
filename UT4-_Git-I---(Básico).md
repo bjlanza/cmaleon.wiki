@@ -242,17 +242,17 @@ git status
 // Podemos obtener la misma información de forma abreviada con:
 git status -s
 git status --short
-# Además se muestra la rama actual
+// Además se muestra la rama actual
 git status -sb
 ```
 Para añadir ficheros al Stage se utiliza el comando `git add`:  
 ``` javascript
 git add [file]
-# Se agregan todos los archivos en el stage
+// Se agregan todos los archivos en el stage
 git add *
-# Se agregan los archivos con la extensión especificada
+// Se agregan los archivos con la extensión especificada
 git add *.[extension]
-# Se agregan todos los archivos dentro de la carpeta especificada
+// Se agregan todos los archivos dentro de la carpeta especificada
 git add /[folder]
 ```  
 Añadir ficheros al repositorio o todos a la vez:  
