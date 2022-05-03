@@ -106,6 +106,8 @@ Git se compone de cuatro tipos de objetos principales:
 * **Refs** apuntan, o se refieren, a otros objetos en el gráfico usando un nombre amigable  
 
 ### Estados de los ficheros en Git
+**Untracked (Sin Seguimiento)** - Git no sigue los cambios y estado de este fichero
+**Tracked (En Seguimiento)** - Git vigila los cambios de este fichero
 **Modified (Modificado)** - Has modificado archivos  
 **Staged (Preparado)** - Has marcado un archivo modificado para que entre en tu próxima instantánea de confirmación  
 **Committed (Confirmado)** - Los datos están almacenados de forma segura en tu base de datos local  
